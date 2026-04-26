@@ -1,0 +1,110 @@
+body {
+  background: linear-gradient(to right, #020617, #0f172a);
+  color: white !important;
+  font-family: Arial;
+}
+
+.text-purple {
+  color: #8b5cf6;
+}
+
+.btn-purple {
+  background: #7c3aed;
+  color: white;
+  border-radius: 20px;
+}
+
+.hero {
+  height: 100vh;
+}
+
+.skill-card {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  margin: 10px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.skill-card:hover {
+  transform: translateY(-10px);
+}
+
+.project-card {
+  background: rgba(255,255,255,0.1);
+  padding: 30px;
+  margin: 10px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: green;
+  color: white;
+  padding: 15px;
+  border-radius: 50%;
+  text-decoration: none;
+}
+
+.mybtn {
+    color: white;
+}
+
+.mybtn:hover {
+    color: #8b5cf6 !important;
+}
+
+a.mybtn {
+    text-decoration: none;
+}
+
+.scroll-text {
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.scroll-text span {
+    display: inline-block;
+    padding-left: 100%;
+    animation: scroll 8s linear infinite;
+}
+
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+}
+
+
+.skills-box {
+    overflow: hidden;
+}
+
+.skills-track {
+    width: max-content;
+    animation: scroll 12s linear infinite;
+}
+
+.bg-color {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    
+}
+
+.skill {
+    margin: 10px;
+    padding: 10px 20px;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
